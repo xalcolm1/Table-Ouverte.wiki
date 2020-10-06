@@ -7,7 +7,7 @@ users
 | username        | string    | not null, |
 | password_digest | string    | not null, unique, indexed|
 
-songs
+posts
 
 | column name     | data type | details   |
 |-----------------|-----------|-----------|
@@ -16,7 +16,7 @@ songs
 | user_id         | bigint    | not null, |
 
 
-playlists
+likes
 | column name     | data type | details   |
 |-----------------|-----------|-----------|
 | id              | integer   | not null, primary key | 
@@ -24,7 +24,7 @@ playlists
 | user_id         | bigint    | not null, |
 
 
-playlists
+comments
 | column name     | data type | details   |
 |-----------------|-----------|-----------|
 | id              | integer   | not null, primary key | 
