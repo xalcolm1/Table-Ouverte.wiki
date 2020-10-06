@@ -16,6 +16,7 @@ resturants
 | owner_id        | bigint    | not null, |
 
 
+
 likes
 | column name     | data type | details   |
 |-----------------|-----------|-----------|
@@ -24,9 +25,11 @@ likes
 | user_id         | bigint    | not null, |
 
 
+
 reviews
 | column name     | data type | details   |
 |-----------------|-----------|-----------|
 | id              | integer   | not null, primary key | 
+| rating         | integer    |  |
 | title           | string    | not null, |
 | user_id         | bigint    | not null, |
