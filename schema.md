@@ -7,6 +7,7 @@ users
 | username        | string    | not null, |
 | password_digest | string    | not null, unique, indexed|
 
+
 resturants
 
 | column name     | data type | details   |
@@ -14,15 +15,7 @@ resturants
 | id              | integer   | not null, primary key | 
 | name            | string    | not null, |
 | owner_id        | bigint    | not null, |
-
-
-
-likes
-| column name     | data type | details   |
-|-----------------|-----------|-----------|
-| id              | integer   | not null, primary key | 
-| title           | string    | not null, |
-| user_id         | bigint    | not null, |
+| address        | string    | not null, indexed|
 
 
 
@@ -31,5 +24,6 @@ reviews
 |-----------------|-----------|-----------|
 | id              | integer   | not null, primary key | 
 | rating         | integer    |  |
-| title           | string    | not null, |
+| title           | string    | not null |
+| body           | text    | not null |
 | user_id         | bigint    | not null, |
