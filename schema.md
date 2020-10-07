@@ -29,11 +29,11 @@
 | column name     | data type | details   |
 |-----------------|-----------|-----------|
 | id              | integer   | not null, primary key | 
-| rating          | integer   |  |
-| title           | string    | not null |
-| body            | text      | not null |
 | user_id         | integer   | not null, foreign key|
 | resturant_id    | integer   | not null, foreign key|
+| title           | string    | not null |
+| body            | text      | not null |
+| rating          | integer   |  |
 
 * user_id references users
 * resturant_id references resturants
