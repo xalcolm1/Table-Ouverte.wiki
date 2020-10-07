@@ -6,7 +6,7 @@ users
 | session_token   | string    | not null, unique, indexed | 
 | username        | string    | not null, |
 | password_digest | string    | not null, unique, indexed|
-| image_url       |
+| image_url       | string    | |
 
 
 resturants
