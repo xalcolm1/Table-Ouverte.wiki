@@ -6,7 +6,7 @@
         id: 1,
         name: "nacho kitchen",
         cuisine: "mexican",
-        
+        address: "1212 13th Street, San Francisco CA"
       },
     
     },
@@ -24,10 +24,20 @@
     },
     reviews: {
       2: { 
-        
+        id: 2
+        title: "Amazing Tacos!!!!!!!!!",
+        rating: 10
+        body: "best Tacos in the world for sure",
+        user_id: 25,
+        resturant_id: 1
       },
       5: {
-
+        id: 5
+        title: "0/ 10",
+        rating: 0
+        body: "no sauce",
+        user_id: 11,
+        resturant_id: 1
       }
     },
   },
@@ -35,8 +45,8 @@
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    login: ["Invalid Username or Password"],
+    reviewForm: ["Review body cannot be empty", "Title cannot be empty"],
   },
   session: { currentUserId: 25 }
 }
