@@ -2,11 +2,11 @@
 
 | **column_name**     | **data_type** |** details **  |
 |-----------------|-----------|-----------|
-| id              | integer   | not null, primary key | 
-| session_token   | string    | not null, unique, indexed | 
-| username        | string    | not null, unique, indexed |
-| email           | string    | not null, unique, indexed |
-| password_digest | string    | not null |
+| id              | integer   | not_null, primary_key | 
+| session_token   | string    | not_null, unique, indexed | 
+| username        | string    | not_null, unique, indexed |
+| email           | string    | not_null, unique, indexed |
+| password_digest | string    | not_null |
 | image_url       | string    | |
 
 * index on username, unique: true
