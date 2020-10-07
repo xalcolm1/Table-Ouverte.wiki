@@ -1,4 +1,4 @@
-# Welcome to the Table Overte wiki!
+# Welcome to the Table Ouverte wiki!
 
  <link for page will go here>
 
