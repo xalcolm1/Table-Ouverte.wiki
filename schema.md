@@ -6,6 +6,7 @@ users
 | session_token   | string    | not null, unique, indexed | 
 | username        | string    | not null, |
 | password_digest | string    | not null, unique, indexed|
+| image_url       |
 
 
 resturants
@@ -15,7 +16,8 @@ resturants
 | id              | integer   | not null, primary key | 
 | name            | string    | not null, |
 | owner_id        | bigint    | not null, |
-| address        | string    | not null, indexed|
+| address         | string    | not null, indexed|
+| image_url       | string    | |
 
 
 
