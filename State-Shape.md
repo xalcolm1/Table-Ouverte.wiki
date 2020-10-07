@@ -1,7 +1,7 @@
 ```js
 {
   entities: {
-    resturants: {
+    restuarants: {
       1: {
         id: 1,
         name: "nacho kitchen",
@@ -29,15 +29,15 @@
         rating: 10
         body: "best Tacos in the world for sure",
         user_id: 25,
-        resturant_id: 1
+        restuarantId: 1
       },
       5: {
         id: 5
         title: "0/ 10",
         rating: 0
         body: "no sauce",
-        user_id: 11,
-        resturant_id: 1
+        userId: 11,
+        restuarantId: 1
       }
     },
   },
