@@ -1,6 +1,6 @@
 # users
 
-| column name     | data type | details   |
+| **column_name**     | **data_type** |** details **  |
 |-----------------|-----------|-----------|
 | id              | integer   | not null, primary key | 
 | session_token   | string    | not null, unique, indexed | 
@@ -15,24 +15,24 @@
 
 # resturants
 
-| column name     | data type | details   |
+| **column_name**     | **data_type** | **details**   |
 |-----------------|-----------|-----------|
-| id              | integer   | not null, primary key | 
-| name            | string    | not null, |
-| address         | string    | not null|
-| phone number    | integer   |  |
+| id              | integer   | not_null, primary_key | 
+| name            | string    | not_null, |
+| address         | string    | not_null|
+| phone_number    | integer   |  |
 | cuisine         | string    |  |
 | image_url       | string    | |
 
 
 # reviews
-| column name     | data type | details   |
+| **column_name**    | **data_typ**e | **details**   |
 |-----------------|-----------|-----------|
-| id              | integer   | not null, primary key | 
-| user_id         | integer   | not null, foreign key|
-| resturant_id    | integer   | not null, foreign key|
-| title           | string    | not null |
-| body            | text      | not null |
+| id              | integer   | not_null, primary_key | 
+| user_id         | integer   | not_null, foreign_key|
+| resturant_id    | integer   | not_null, foreign_key|
+| title           | string    | not_null |
+| body            | text      | not_null |
 | rating          | integer   |  |
 
 * user_id references users
