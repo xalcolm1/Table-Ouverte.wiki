@@ -3,12 +3,12 @@
  <link for page will go here>
 
 
-* [MVPs](https://github.com/xalcolm1/Table-Ouverte/wiki/frontend_routes)
+* [Frontend Routes](https://github.com/xalcolm1/Table-Ouverte/wiki/Frontend-Routes)
 
-* [MVPs](https://github.com/xalcolm1/Table-Ouverte/wiki/backend_routes)
+* [Backend Routes](https://github.com/xalcolm1/Table-Ouverte/wiki/Backend-Routes)
 
 * [MVPs](https://github.com/xalcolm1/Table-Ouverte/wiki/MVPS)
 
-* [MVPs](https://github.com/xalcolm1/Table-Ouverte/wiki/schema)
+* [schema](https://github.com/xalcolm1/Table-Ouverte/wiki/schema)
 
-* [StateShape](https://github.com/xalcolm1/Table-Ouverte/wiki/state_shape)
+* [State Shape](https://github.com/xalcolm1/Table-Ouverte/wiki/State-Shape)
