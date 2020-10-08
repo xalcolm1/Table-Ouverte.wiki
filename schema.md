@@ -37,3 +37,6 @@
 
 * user_id references users
 * resturant_id references resturants
+
+
+# reservations
