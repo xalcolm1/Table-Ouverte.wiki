@@ -11,9 +11,9 @@
 # restaurants
 * GET /api/restaurants - returns relevant resturants (filtered by location, and vacancy at a given date and time )
 * GET /api/restaurants/:id - returns restaurant
+* POST /api/restaurants/:reataurant_id/review - add a review
+* DELETE /api/restaurants/:restaurant_id/review - remove a review
 
 
+# reservations
 
-# reviews
-* POST /api/chirps/:chirp_id/review - like a chirp
-* DELETE /api/chirps/:chirp_id/likes - unlike a chirp
