@@ -5,20 +5,20 @@
    *RestaurantIndexItem
    
 
-* /login
- * SessionForm
+*  /login
+ *  SessionForm
 
-* /signup
-  * SessionForm
+*  /signup
+  *  SessionForm
 
-* /restaurants/:restaurantId
-   * ReservationComponent
-   * LocationComponent
+*  /restaurants/:restaurantId
+   *  ReservationComponent
+   *  LocationComponent
 
 
-* /users/:userId
-  * UserProfileComponent
-  * ReservationIndex
-  * ReservationIndexItem
+*  /users/:userId
+  *  UserProfileComponent
+  *  ReservationIndex
+  *  ReservationIndexItem
 
 
