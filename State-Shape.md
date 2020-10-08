@@ -28,7 +28,7 @@
         title: "Amazing Tacos!!!!!!!!!",
         rating: 10
         body: "best Tacos in the world for sure",
-        user_id: 25,
+        userId: 25,
         restuarantId: 1
       },
       5: {
