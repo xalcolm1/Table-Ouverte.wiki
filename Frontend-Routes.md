@@ -12,6 +12,7 @@
     *  SessionForm
 
 *  /restaurants/:restaurantId
+    *  ReviewComponent
     *  ReservationComponent
     *  LocationComponent
 
