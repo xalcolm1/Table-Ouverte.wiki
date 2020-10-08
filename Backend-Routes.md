@@ -1,5 +1,5 @@
 # users
-* GET /api/users - returns the user information of displayed chirps and for the User Search feature
+* GET /api/users - profile information
 * POST /api/users - sign up
 
 # session
@@ -9,7 +9,7 @@
 
 
 # restaurants
-* GET /api/restaurants - returns relevant resturants (filtered by location)
+* GET /api/restaurants - returns relevant resturants (filtered by location, and vacancy at a given date and time )
 * GET /api/restaurants/:id - returns restaurant
 
 
