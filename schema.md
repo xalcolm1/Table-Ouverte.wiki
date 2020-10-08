@@ -40,3 +40,13 @@
 
 
 # reservations
+| **column_name**    | **data_typ**e | **details**   |
+|-----------------|-----------|-----------|
+| id              | integer   | not_null, primary_key | 
+| user_id         | integer   | not_null, foreign_key|
+| resturant_id    | integer   | not_null, foreign_key|
+| date            | string     | not_null |
+
+
+* user_id references users
+* resturant_id references resturants
