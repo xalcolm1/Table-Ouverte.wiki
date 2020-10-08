@@ -6,14 +6,14 @@
    
 
 *  /login
- *  SessionForm
+   *  SessionForm
 
 *  /signup
-  *  SessionForm
+   *  SessionForm
 
 *  /restaurants/:restaurantId
-   *  ReservationComponent
-   *  LocationComponent
+    *  ReservationComponent
+    *  LocationComponent
 
 
 *  /users/:userId
