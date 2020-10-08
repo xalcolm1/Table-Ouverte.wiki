@@ -1,6 +1,6 @@
 # Welcome to the Table Ouverte wiki!
 
- ## link for page will go here
+ ## link to Table Ouverte will go here
 
 
 * [Frontend Routes](https://github.com/xalcolm1/Table-Ouverte/wiki/Frontend-Routes)
