@@ -1,23 +1,24 @@
 * /
    *home page
    *ResturantFinderComponent
-   *ResturantIndexComponent
-   *
+   *ResturantIndex
+   *RestaurantIndexItem
+   
 
 * /login
  * SessionForm
 
 * /signup
-  *SessionForm
+  * SessionForm
 
-*/feed
-   *ChirpIndex
-   *ChirpIndexItem
+* /restaurants/:restaurantId
+   * ReservationComponent
+   * LocationComponent
 
 
-*/users/:userId
-  *UserProfileComponent
-  *ReservationIndex
-  *ReservationIndexItem
+* /users/:userId
+  * UserProfileComponent
+  * ReservationIndex
+  * ReservationIndexItem
 
 
