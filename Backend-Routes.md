@@ -15,5 +15,3 @@
 * DELETE /api/restaurants/:restaurant_id/review - remove a review
 
 
-# reservations
-
