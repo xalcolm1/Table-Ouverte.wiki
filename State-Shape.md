@@ -45,7 +45,6 @@
     loading: true/false
   },
   errors: {
-    userErrors: [],
     sessionErrors: [],
     login: ["Invalid Username or Password"],
     reviewForm: ["Review body cannot be empty", "Title cannot be empty"],
