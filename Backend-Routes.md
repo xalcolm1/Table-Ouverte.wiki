@@ -1,7 +1,7 @@
 
 # HTML
 
- * `GET /` `staticPages#root`
+ * GET `/` `staticPages#root`
 
 # API endpoints
 
