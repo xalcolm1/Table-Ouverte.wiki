@@ -1,25 +1,25 @@
-*  /
+*  `/`
    * home page
-   * ResturantFinderComponent
-   * ResturantIndex
-   * RestaurantIndexItem
+      * ResturantFinderComponent
+      * ResturantIndex
+          * RestaurantIndexItem
    
 
-*  /login
+*  `/login`
     *  SessionForm
 
-*  /signup
+*  `/signup`
     *  SessionForm
 
-*  /restaurants/:restaurantId
+*  `/restaurants/:restaurantId`
     *  ReviewComponent
     *  ReservationComponent
     *  LocationComponent
 
 
-*  /users/:userId
+*  `/users/:userId`
    *  UserProfileComponent
-   *  ReservationIndex
-   *  ReservationIndexItem
+       *  ReservationIndex
+          *  ReservationIndexItem
 
 
