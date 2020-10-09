@@ -1,4 +1,4 @@
-Table Overte is a Resturant reservation booking application.
+Table Overte is a Restaurant reservation booking application.
 
 The Features of Table Ouverte will be
 
