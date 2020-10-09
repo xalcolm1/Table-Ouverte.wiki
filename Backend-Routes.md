@@ -18,6 +18,8 @@
 ## `restaurants`
 * GET `/api/restaurants` - returns relevant resturants (filtered by location, and vacancy at a given date and time )
 * GET `/api/restaurants/:id` - returns restaurant
+
+## `reviews`
 * POST `/api/restaurants/:reataurant_id/review` - add a review
 * DELETE `/api/restaurants/:restaurant_id/review` - remove a review
 
