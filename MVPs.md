@@ -1,6 +1,6 @@
 Table Overte is a Resturant reservation booking application.
 
-The Features include:
+The Features of Table Ouverte will be
 
 ### 1. Production README
 
@@ -35,6 +35,16 @@ The Features include:
 
        * the next part will be an index of suggested restaurants based on the city 
 
+       * the index will be sliced into categories and each category will be a RestaurantIndexComponent 
+           this component will have a unordered list in the style of a carousel 
+
+        * the index items hold information such as an image, the name of the restaurant a representation of the ratings, number of reviews, 
+
+            type of cuisine served a representation of the price and a location. all items will be nested inside of a link to the restaurant
+
+        * this may take me _2 to 3 days_ to completely style and build out.
+
+ 
  
 ### 4. All users will have the ability to book a restaurant reservation
 
@@ -42,7 +52,7 @@ The Features include:
 
    * this componenent appears on the restaurant show page and is responible for connecting users to resuarants
 
-   * this should take 2 days to fully build out and style
+   * this should take _2 days_ to fully build out and style
 
 
 ### 5. User profile 
