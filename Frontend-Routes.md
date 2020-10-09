@@ -1,7 +1,7 @@
 *  `/`
    * home page
-      * ResturantFinderComponent
-      * ResturantIndex
+      * RestaurantFinderComponent
+      * RestaurantIndex
           * RestaurantIndexItem
    
 
