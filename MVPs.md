@@ -2,6 +2,13 @@ Table Overte is a Resturant reservation booking application.
 
 The Features of Table Ouverte will be
 
+_Create and search restaurants_
+_Reservations_
+_Ratings/reviews_
+_Favorites_
+_Bonus: Discover/explore_
+_Bonus: points for bookings and usage of site_
+
 ### 1. Production README
 
 
@@ -11,7 +18,7 @@ The Features of Table Ouverte will be
  
    * I will add code snippets to break down specific features and explain what they do in more depth 
 
-   * my README will also show which features have render errors
+   * my README will also show which features have render error
  
 
 ### 2. Navbar (login,logout, sign up)
@@ -27,7 +34,12 @@ The Features of Table Ouverte will be
      
    * this will take up to _2 days_ to adequtely build and style.
 
-### 3. Main page 
+### 3. restaurant creation
+
+   * a user will be able to create a user will be able to access a restaurant creation form 
+
+   * upon submition the restaurant will be added to the list of restaurants
+### 4. Main page 
 
    * the main page will be split in to two main parts the first part will be a search bar component. 
 
@@ -46,7 +58,7 @@ The Features of Table Ouverte will be
  
  
  
-### 4. All users will have the ability to book a restaurant reservation
+### 5. All users will have the ability to book a restaurant reservation
 
    * this is the core functionality of my application
 
@@ -55,7 +67,8 @@ The Features of Table Ouverte will be
    * this should take _2 days_ to fully build out and style
 
 
-### 5. User profile 
+
+### 6. User profile 
 
    * a logged in user will be able to view all reservations that are pending from the nav bar dropdown 
    
@@ -63,8 +76,6 @@ The Features of Table Ouverte will be
        and reservations as well as restaurant history
 
    * this will take up to _2 days_ to adequtely build and style.
-
-### 6.
 
 
 ### 7. The final step will be adding the website to a heroku webserver
