@@ -1,4 +1,4 @@
-# users
+# `users`
 
 | **column_name**     | **data_type** | details           |
 |---------------------|---------------|---------------------------|
@@ -13,7 +13,7 @@
 * index on email, unique: true
 * index on session_token, unique: true
 
-# resturants
+# `resturants`
 
 | **column_name**     | **data_type** | **details**   |
 |-----------------|-----------|-----------|
@@ -25,7 +25,7 @@
 | image_url       | string    | |
 
 
-# reviews
+# `reviews`
 | **column_name**    | **data_typ**e | **details**   |
 |-----------------|-----------|-----------|
 | id              | integer   | not_null, primary_key | 
@@ -39,7 +39,7 @@
 * resturant_id references resturants
 
 
-# reservations
+# `reservations`
 | **column_name**    | **data_typ**e | **details**   |
 |-----------------|-----------|-----------|
 | id              | integer   | not_null, primary_key | 
