@@ -29,21 +29,21 @@ The Features of Table Ouverte will be
 
 ### 3. Main page 
 
-       * the main page will be split in to two main parts the first part will be a search bar component. 
+         * the main page will be split in to two main parts the first part will be a search bar component. 
 
-       * the search bar will have 3 drop down menus one for each of the following: _date_, _time_ and  _number of guests _
+         * the search bar will have 3 drop down menus one for each of the following: _date_, _time_ and  _number of guests _
 
-       * the next part will be an index of suggested restaurants based on the city 
+         * the next part will be an index of suggested restaurants based on the city 
 
-       * the index will be sliced into categories and each category will be a RestaurantIndexComponent 
+          * the index will be sliced into categories and each category will be a RestaurantIndexComponent 
            this component will have a unordered list in the style of a carousel 
 
-        * the index items hold information such as an image, the name of the restaurant a representation of the ratings, number of reviews, 
+         * the index items hold information such as an image, the name of the restaurant a representation of the ratings, number of reviews, 
 
             type of cuisine served a representation of the price and a location. all items will be nested inside of a link to the restaurant
 
-        * this may take me _2 to 3 days_ to completely style and build out.
-
+          * this may take me _2 to 3 days_ to completely style and build out.
+ 
  
  
 ### 4. All users will have the ability to book a restaurant reservation
