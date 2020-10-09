@@ -20,7 +20,7 @@
 * GET `/api/restaurants/:id` - returns restaurant
 
 ## `reviews`
-* POST `/api/restaurants/:reataurant_id/review` - add a review
-* DELETE `/api/restaurants/:restaurant_id/review` - remove a review
+* POST `/api/reviews` - add a review
+* DELETE `/api/review/review_id` - remove a review
 
 
