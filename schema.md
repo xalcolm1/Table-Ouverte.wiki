@@ -40,7 +40,7 @@
 
 
 # `reservations`
-| **column_name**    | **data_typ**e | **details**   |
+| **`column_name`**    | **`data_type`** | **`details`**   |
 |-----------------|-----------|-----------|
 | id              | integer   | not_null, primary_key | 
 | `user_id`         | integer   | not_null, `foreign_key`|
