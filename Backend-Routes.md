@@ -1,17 +1,17 @@
 # users
-* GET /api/users - profile information
-* POST /api/users - sign up
+* GET `/api/users` - profile information
+* POST `/api/users` - sign up
 
 # session
-* POST /api/session - log in
-* DELETE /api/session - log out
+* POST `/api/session` - log in
+* DELETE `/api/session` - log out
 
 
 
 # restaurants
-* GET /api/restaurants - returns relevant resturants (filtered by location, and vacancy at a given date and time )
-* GET /api/restaurants/:id - returns restaurant
-* POST /api/restaurants/:reataurant_id/review - add a review
-* DELETE /api/restaurants/:restaurant_id/review - remove a review
+* GET `/api/restaurants` - returns relevant resturants (filtered by location, and vacancy at a given date and time )
+* GET `/api/restaurants/:id` - returns restaurant
+* POST `/api/restaurants/:reataurant_id/review` - add a review
+* DELETE `/api/restaurants/:restaurant_id/review` - remove a review
 
 
