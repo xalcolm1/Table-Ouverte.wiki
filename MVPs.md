@@ -36,11 +36,11 @@ The Features of Table Ouverte will be
    * the next part will be an index of suggested restaurants based on the city 
 
    * the index will be sliced into categories and each category will be a RestaurantIndexComponent 
-           this component will have a unordered list in the style of a carousel 
+      this component will have a unordered list in the style of a carousel 
 
    * the index items hold information such as an image, the name of the restaurant a representation of the ratings, number of reviews, 
 
-            type of cuisine served a representation of the price and a location. all items will be nested inside of a link to the restaurant
+     type of cuisine served a representation of the price and a location. all items will be nested inside of a link to the restaurant
 
    * this may take me _2 to 3 days_ to completely style and build out.
  
