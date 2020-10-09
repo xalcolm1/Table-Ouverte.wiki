@@ -13,7 +13,7 @@
 * index on email, unique: true
 * index on session_token, unique: true
 
-# `resturants`
+# `restaurants`
 
 | **column_name**      | **data_type**  | **details**         |
 |--------------------|--------------|-------------------------|
@@ -32,13 +32,13 @@
 |----------------------|-----------------|-----------------------|
 | `id`                   | integer         | not_null, primary_key | 
 | `user_id`            | integer         | not_null, `foreign_key`|
-| `resturant_id`       | integer         | not_null, `foreign_key`|
+| `restaurant_id`       | integer         | not_null, `foreign_key`|
 | `title`                | string          | not_null |
 | `body`                 | text            | not_null |
 | `rating`               | integer         |  |
   
 * `user_id` references users
-* `resturant_id` references resturants
+* `restaurant_id` references restaurants
 
 
 # `reservations`
@@ -46,9 +46,9 @@
 |----------------------|-----------------|------------------------|
 | `id`                  | integer         | not_null, primary_key  | 
 | `user_id`            | integer         | not_null, `foreign_key`|
-| `resturant_id`       | integer         | not_null, `foreign_key`|
+| `restaurant_id`       | integer         | not_null, `foreign_key`|
 | `date`                 | string          | not_null               |
 
 
 * `user_id` references users
-* `resturant_id` references resturants
+* `restaurant_id` references restaurants
