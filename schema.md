@@ -1,6 +1,6 @@
 # `users`
 
-| **column_name**     | **data_type** | details           |
+|     `column_name`   | `data_type`   | `details`                 |
 |---------------------|---------------|---------------------------|
 | id                  | integer       | not_null, primary_key     | 
 | session_token       | string        | not_null, unique, indexed | 
@@ -15,7 +15,7 @@
 
 # `resturants`
 
-| **column_name**     | **data_type** | **details**   |
+| `column_name`      | `data_type`  | `details`    |
 |-----------------|-----------|-----------|
 | id              | integer   | not_null, primary_key | 
 | name            | string    | not_null, |
@@ -26,7 +26,7 @@
 
 
 # `reviews`
-| **column_name**    | **data_typ**e | **details**   |
+| **`column_name`**    | **`data_type`** | **`details`**   |
 |-----------------|-----------|-----------|
 | id              | integer   | not_null, primary_key | 
 | `user_id`         | integer   | not_null, `foreign_key`|
@@ -43,8 +43,8 @@
 | **column_name**    | **data_typ**e | **details**   |
 |-----------------|-----------|-----------|
 | id              | integer   | not_null, primary_key | 
-| `user_id`         | integer   | not_null, foreign_key|
-| `resturant_id`   | integer   | not_null, foreign_key|
+| `user_id`         | integer   | not_null, `foreign_key`|
+| `resturant_id`   | integer   | not_null, `foreign_key`|
 | date            | string     | not_null |
 
 
