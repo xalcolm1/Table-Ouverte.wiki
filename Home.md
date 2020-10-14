@@ -1,6 +1,6 @@
 # Welcome to the Table Ouverte wiki!
 
- [link to Table Ouverte will go here](/)
+ [visit Table Ouverte](https://tableouverte.herokuapp.com/#/)
 
 
 
