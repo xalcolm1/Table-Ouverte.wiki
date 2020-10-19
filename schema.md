@@ -17,8 +17,8 @@
 |--------------------|--------------|-------------------------|
 | `id`                 | integer      | not_null, primary_key |
 | `owner_id`         | integer      | not_null, `foreign_key` |
-| `name`               | string       | not_null,             |
-| `address`            | string       | not_null              |
+| `name`               | string       | not_null, unique, indexed |
+| `address`            | string       | not_null, unique, indexed |
 | `phone_number`       | integer      | |
 | `cuisine`            | string       | |
 | `image_url`          | string       | |
