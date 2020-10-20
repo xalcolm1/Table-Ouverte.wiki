@@ -16,6 +16,8 @@
 
 
 ## `restaurants`
+* POST `/api/restaurants` - creates a new restaurant
+* DELETE `/api/restaurants` - destroys a restaurant
 * GET `/api/restaurants` - returns relevant restaurants (filtered by location, and vacancy at a given date and time )
 * GET `/api/restaurants/:id` - returns restaurant
 
