@@ -11,6 +11,9 @@
 *  `/signup`
     *  SessionForm
 
+* `/restaurants`
+    * all restaurants
+
 *  `/restaurants/:restaurantId`
     *  ReviewComponent
     *  ReservationComponent
