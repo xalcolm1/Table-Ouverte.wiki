@@ -19,8 +19,8 @@
 | `owner_id`         | integer      | not_null, `foreign_key` |
 | `name`               | string       | not_null, unique, indexed |
 | `address`            | string       | not_null, unique, indexed |
+| `cuisine`            | string       | indexed |
 | `phone_number`       | integer      | |
-| `cuisine`            | string       | |
 | `image_url`          | string       | |
 
 * `owner_id` references users
