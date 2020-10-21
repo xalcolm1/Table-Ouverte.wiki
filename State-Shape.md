@@ -13,12 +13,16 @@
     users: {
       11: {
         id: 11,
-        username: "jose1",  
+        firstname: "jose",
+        lastname: "enrique",
+        email: "jose1@123.com",  
            
       },
       25: {
         id: 25,
-        username: "carlos",
+        firstname: "carlos",
+        lastname: "lectorus",
+        email: "carlos@lol.com",
         imgUrl: "https://gph.is/st/m7zrbQY"
       }
     },
