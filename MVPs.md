@@ -36,25 +36,25 @@ _Bonus: points for bookings and usage of site_
 
 ### 3. restaurant creation
 
-   * a user will be able to create a user will be able to access a restaurant creation form 
+   * a user will be able to access a restaurant creation form 
 
-   * upon submition the restaurant will be added to the list of restaurants
+   * upon submission, the restaurant will be added to the list in their profile
 ### 4. Main page 
 
-   * the main page will be split in to two main parts the first part will be a search bar component. 
+   * the main page will be split into two main parts the first part will be a search bar component. 
 
-   * the search bar will have 3 drop down menus one for each of the following: _date_, _time_ and  _number of guests _
+   * the search bar will have 3 drop-down menus one for each of the following: _date_, _time_ and  _number of guests _
 
    * the next part will be an index of suggested restaurants based on the city 
 
    * the index will be sliced into categories and each category will be a RestaurantIndexComponent 
-      this component will have a unordered list in the style of a carousel 
+      this component will have an unordered list in the style of a carousel 
 
    * the index items hold information such as an image, the name of the restaurant a representation of the ratings, number of reviews, 
 
      type of cuisine served a representation of the price and a location. all items will be nested inside of a link to the restaurant
 
-   * this may take me _2 to 3 days_ to completely style and build out.
+   * this may take me _2 to 3 days_ to completely style and build-out.
  
  
  
@@ -62,7 +62,7 @@ _Bonus: points for bookings and usage of site_
 
    * this is the core functionality of my application
 
-   * this componenent appears on the restaurant show page and is responible for connecting users to resuarants
+   * this component appears on the restaurant show page and is responsible for connecting users to restaurants
 
    * this should take _2 days_ to fully build out and style
 
@@ -70,12 +70,12 @@ _Bonus: points for bookings and usage of site_
 
 ### 6. User profile 
 
-   * a logged in user will be able to view all reservations that are pending from the nav bar dropdown 
+   * a logged-in user will be able to view all reservations that are pending from the navbar dropdown 
    
-   * a logged in user will also be able to click on their profile button from the nav bar to view profile information 
+   * a logged-in user will also be able to click on their profile button from the navbar to view profile information 
        and reservations as well as restaurant history
 
-   * this will take up to _2 days_ to adequtely build and style.
+   * this will take up to _2 days_ to adequately build and style.
 
 
 ### 7. The final step will be adding the website to a heroku webserver
