@@ -2,12 +2,12 @@ Table Overte is a Restaurant reservation booking application.
 
 The Features of Table Ouverte will be
 
-_Create and search restaurants_
-_Reservations_
-_Ratings/reviews_
-_Favorites_
-_Bonus: Discover/explore_
-_Bonus: points for bookings and usage of site_
+1. _Create and search restaurants_
+2. _Reservations_
+3. _Ratings/reviews_
+4. _Favorites_
+5. _Bonus: Discover/explore_
+6. _Bonus: points for bookings and usage of site_
 
 ### 1. Production README
 
