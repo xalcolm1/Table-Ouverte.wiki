@@ -6,8 +6,32 @@
         id: 1,
         name: "nacho kitchen",
         cuisine: "mexican",
-        address: "1212 13th Street, San Francisco CA"
-      },
+        address: "1212 13th Street, San Francisco CA",
+        reviews: {
+                   0: { 
+                      review: {
+                               id: 2,
+                               overall: 5,
+                               body: "best Tacos in the world for sure",
+                               user_id: 25,
+                               restuarant_id: 1
+                       },
+                      firstname: jose
+                   },
+                   1: {
+                      review: {
+                              id: 5,
+                              overall: 0,
+                              body: "no sauce",
+                              user_id: 11,
+                              restuarant_id: 1
+                              },
+                      firstname: jose
+                      
+                    }
+
+
+        },
     
     },
     users: {
@@ -26,24 +50,7 @@
         imgUrl: "https://gph.is/st/m7zrbQY"
       }
     },
-    reviews: {
-      2: { 
-        id: 2,
-        title: "Amazing Tacos!!!!!!!!!",
-        rating: 10,
-        body: "best Tacos in the world for sure",
-        userId: 25,
-        restuarantId: 1
-      },
-      5: {
-        id: 5,
-        title: "0/ 10",
-        rating: 0,
-        body: "no sauce",
-        userId: 11,
-        restuarantId: 1
-      }
-    },
+    
   },
   ui: {
     loading: true/false
